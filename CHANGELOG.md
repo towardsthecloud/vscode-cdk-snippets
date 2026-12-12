@@ -2,6 +2,10 @@ Changelog
 =========
 
 
+2.115.6 (2026-12-12)
+--------------------
+- Snippets target AWS CDK 2.279.0 in TypeScript and Python. Existing prefixes insert required properties; append `-full` for bounded optional-property examples. Placeholder values must be edited for your resource.
+
 2.115.5 (2026-11-27)
 --------------------
 - Snippets target AWS CDK 2.278.0 in TypeScript and Python. Existing prefixes insert required properties; append `-full` for bounded optional-property examples. Placeholder values must be edited for your resource.
